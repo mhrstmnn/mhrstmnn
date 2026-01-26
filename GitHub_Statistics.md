@@ -15,4 +15,4 @@
 
 ## [GitHub Streaks 🔥](https://github.com/denvercoder1/github-readme-streak-stats)
 
-![GitHub Streaks](https://github-readme-streak-stats.herokuapp.com/?user=mhrstmnn)
+![GitHub Streaks](https://streak-stats.demolab.com/?user=mhrstmnn)
