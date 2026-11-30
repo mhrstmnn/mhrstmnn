@@ -1,29 +1,45 @@
-## Hi there 👋🏻
+<div align="center">
 
-### Welcome to my GitHub profile!
+# Hi, I'm Michael 👋🏻
 
-![GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mhrstmnn&theme=default)
+Software Developer at [GAMS](https://www.gams.com) · based in Germany · open to collaborating on open source projects
 
-<!--
-**mhrstmnn/mhrstmnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Get in touch](https://img.shields.io/badge/Get_in_touch-links.hrstmnn.de-2f80ed?style=for-the-badge)](https://links.hrstmnn.de)
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech I Work With
 
-### My name is Michael and …
+**Languages I've used the most**
 
-- I live in [Germany](https://goo.gl/maps/K9EeGfAKvvNEEACPA) 📍
-- The languages I've used the most are: [TypeScript](https://www.typescriptlang.org), [Nim](https://nim-lang.org), [C++](https://en.wikipedia.org/wiki/C%2B%2B), [Python](https://www.python.org), [Java](https://www.oracle.com/java/), [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [PHP](https://www.php.net) back in the days 
-- Some frameworks that I like: [Vue.js](https://vuejs.org), [Nuxt](https://nuxt.com), [Hono](https://hono.dev), [Astro](https://astro.build), [UnoCSS](https://unocss.dev) and [Pico.css](https://picocss.com)
-- You can see my GitHub Statistics [here](GitHub_Statistics.md) 📊
-- I'm looking to collaborate on open source projects 👨🏻‍💻
-- How to reach me: via one of the options [here](https://links.hrstmnn.de) 📫
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Nim](https://img.shields.io/badge/Nim-FFE953?style=flat-square&logo=nim&logoColor=black)](https://nim-lang.org)
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![PHP](https://img.shields.io/badge/PHP_(back_in_the_day)-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
+
+**Frameworks I like**
+
+[![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)](https://vuejs.org)
+[![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)](https://nuxt.com)
+[![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)](https://hono.dev)
+[![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
+[![UnoCSS](https://img.shields.io/badge/UnoCSS-333333?style=flat-square&logo=unocss&logoColor=white)](https://unocss.dev)
+[![Pico.css](https://img.shields.io/badge/Pico.css-1095C1?style=flat-square)](https://picocss.com)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mhrstmnn&count_private=true&show_icons=true&hide_border=true&theme=github_dark">
+    <img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=mhrstmnn&count_private=true&show_icons=true&hide_border=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mhrstmnn&layout=compact&hide_border=true&theme=github_dark">
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhrstmnn&layout=compact&hide_border=true">
+  </picture>
+</p>
+
+<p align="center"><a href="GitHub_Statistics.md">More statistics →</a></p>
